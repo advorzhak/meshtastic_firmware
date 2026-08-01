@@ -58,7 +58,7 @@ void setupNicheGraphics()
     // Set how unhealthy additional FAST updates beyond this number are
     inkhud->setDisplayResilience(20, 1.5);
 
-    // Select fonts
+    // Use the code page selected by AppletFont.h for the build's OLED language.
     InkHUD::Applet::fontLarge = FREESANS_12PT;
     InkHUD::Applet::fontMedium = FREESANS_9PT;
     InkHUD::Applet::fontSmall = FREESANS_6PT;

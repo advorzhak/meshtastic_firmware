@@ -8,6 +8,12 @@
   "[cpp]": {
     "editor.defaultFormatter": "trunk.io"
   },
+  "[c]": {
+    "editor.defaultFormatter": "trunk.io"
+  },
+  "[python]": {
+    "editor.defaultFormatter": "ms-python.python"
+  },
   "[powershell]": {
     "editor.defaultFormatter": "ms-vscode.powershell"
   }
